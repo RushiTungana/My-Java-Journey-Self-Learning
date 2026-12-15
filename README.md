@@ -1,3 +1,3 @@
-# 02 — Control Flow
+# 03 — Methods
 
-Use `if`, `else if`, `switch`, `for`, `while`, and `do-while` to control program execution. Use `break` to exit a loop and `continue` to skip to the next iteration.
+Methods package reusable behavior. Learn parameters, return values, method signatures, overloading, scope, and recursion.
